@@ -3,7 +3,7 @@
 An end-to-end machine learning project: it cleans text data, compares three
 classifiers, tunes the best one with cross-validation, evaluates it properly on
 imbalanced data, and serves predictions through a command-line tool and a
-Streamlit web app.
+Streamlit web app. https://sms-spam-detector-vc6akrtxhwq3wx4j4bcwx4.streamlit.app/
 
 ## Results (held-out test set, 1,034 messages)
 
